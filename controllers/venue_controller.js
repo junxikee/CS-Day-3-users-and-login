@@ -1,7 +1,7 @@
 const Venue = require("../models/Venue");
 
 // GET: Get all venues
-exports.allVenues = async (req, res) => {
+exports.allVenue = async (req, res) => {
   try {
     const venues = await Venue.find();
     res.json(venues);
